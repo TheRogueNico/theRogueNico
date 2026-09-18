@@ -2,7 +2,7 @@
 
 ## 📜️ About Me
 
-Just a dev.
+- I make random shit with Go. Mostly CLI/TUI tools but you'll never know.
 
 ## 📚️ Stuff I Know
 
