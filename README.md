@@ -2,10 +2,7 @@
 
 ## 📜️ About Me
 
-- 🌐️ Go developer
-- ⌨️ Terminal addict
-- 🎓️ Computer science student
-- 🚩 CTF player and cybersecurity hobbyist
+Just a dev.
 
 ## 📚️ Stuff I Know
 
